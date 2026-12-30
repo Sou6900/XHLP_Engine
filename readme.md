@@ -19,22 +19,22 @@ An engine to parse, measure, and preview Android XML layouts. **XHLP 2.0** comes
 
 ## Preview Sample
 
-<center>
-<div style="display:flex;overflow:auto; gap:8px;">
-  <img src="https://i.postimg.cc/qqLjLTBR/Screenshot-2026-02-09-15-17-05-89-a2cf8efcdd42a8e6f7906303f104fb67.jpg" alt="XHLP Layout Preview Sample" style="width:400px;border-radius:5px;">
-</div>
-</center>
+<img width="1080" height="1080" alt="clipboard_img_thumb" src="https://github.com/user-attachments/assets/92a20684-bf56-411a-8b31-72179237f9b9" />
+
+
+
+<img width="1080" height="740" alt="clipboard_img_thumb" src="https://github.com/user-attachments/assets/f384a480-7c21-487f-862a-dbc80f33f5a1" />
+
 
 ---
-
-## How It Works
 
 ## How It Works
 
 XHLP 2.0 operates as a multi-pass layout compilation pipeline. It first builds a project dependency graph from raw Android XML and resource directories, resolves inheritance chains and qualifier precedence into a normalized intermediate representation (IR), and executes recursive Android-style constraint and `MeasureSpec` layout passes with multi-stage measurement convergence. Finally, it lowers complex drawable hierarchies and layout geometry into layered vector/Canvas output, synced with the **Blueprint V5.1** overlay engine and the source-mapped `xhlp/editor` AST pipeline.
 
 
-<img src="https://i.postimg.cc/bNc7j0Kd/Picsart-26-02-09-22-13-40-837.jpg" alt="XHLP Architecture Visual" style="width:400px;margin-right:10px;">
+
+<img width="1080" height="713" alt="clipboard_img_thumb" src="https://github.com/user-attachments/assets/b9024206-877a-43fb-9ddf-2b8329ced78c" />
 
 ### Core Features
 
@@ -71,6 +71,9 @@ XHLP 2.0 operates as a multi-pass layout compilation pipeline. It first builds a
 
 Built-in renderers (`ViewFactory`) for standard Android, AppCompat, AndroidX, and Material views:
 
+<img width="1080" height="1158" alt="clipboard_img_thumb" src="https://github.com/user-attachments/assets/35cdb6db-f212-47f3-9f98-a73938d8ecd6" />
+
+
 * **Basic Views & Text:** `View`, `TextView`, `Button`, `EditText`, `Space`, `CheckedTextView`, `TextClock`, `MaterialDivider`.
 * **Inputs & Controls:** `CheckBox`, `Switch` / `SwitchCompat` / `SwitchMaterial`, `ToggleButton`, `RadioGroup`, `RadioButton`, `SeekBar`, `Spinner`, `RatingBar`, `SearchView`, `Chip`, `ChipGroup`, `TextInputLayout`.
 * **Progress & Media:** `ProgressBar`, `LinearProgressIndicator`, `CircularProgressIndicator`, `ImageView`, `FloatingActionButton`, `MapView` (placeholder).
@@ -78,6 +81,10 @@ Built-in renderers (`ViewFactory`) for standard Android, AppCompat, AndroidX, an
 * **Navigation & Chrome:** `Toolbar` / `MaterialToolbar`, `ActionMenuItemView`, `BottomNavigationView`, `TabLayout`, `BottomAppBar`, `NavigationView`, `DrawerLayout`.
 * **Constraint Helpers:** `Guideline`, `Barrier`, `Group`, `Flow`, `Layer`, `Placeholder`.
 * **Fallback:** Unknown or custom views render as `UnsupportedView` instead of crashing the preview.
+
+
+<img width="1080" height="2218" alt="clipboard_img_thumb" src="https://github.com/user-attachments/assets/3f0d2b56-546e-4093-bc7d-e712e2221445" />
+
 
 ### Blueprint V5.1 Renderer
 
@@ -108,6 +115,7 @@ A DOM-free XML editing toolkit exported separately if you want to build a visual
 | `xhlp/adapters/acode` | Acode filesystem adapter |
 | `xhlp/styles.css` | Minimal engine stylesheet |
 
+*Upgrading XHLP 3.0v, Package will available soon, We're preaparing this. May take some Months or Year.
 ---
 
 ## Component Support Status
@@ -252,7 +260,7 @@ There are **19 test suites** (~115 tests and Over 700 complex xml layout side by
 
 ## Repository
 
-Package/module will be available soon.
+We're upgrading XHLP 3.0, Package/module will be available soon.
 
 ## License
 
