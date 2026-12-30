@@ -10,6 +10,10 @@ An engine to parse, measure, and preview Android XML layouts. **XHLP 2.0** comes
 
 **XHLP 2.0** is built so you can drop Android XML layout previews into any JS/TS app.
 
+
+
+<img width="1080" height="1158" alt="clipboard_img_thumb" src="https://github.com/user-attachments/assets/35cdb6db-f212-47f3-9f98-a73938d8ecd6" />
+
 - **Runs anywhere:** Modern browsers, Android WebView, Electron, editors, and Node.js (`>= 18.0.0`).
 - **Multiple builds:** ESM, CJS, browser bundle, TypeScript types (`types/`), WebView bridge (`xhlp/webview`), Node helper (`xhlp/node`), headless editor API (`xhlp/editor`), and engine CSS (`xhlp/styles.css`).
 - **No built-in UI:** It only outputs the layout DOM and optional Blueprint overlay. You build your own toolbars, zoom controls, and panels.
@@ -70,8 +74,6 @@ XHLP 2.0 operates as a multi-pass layout compilation pipeline. It first builds a
 ### Supported Widgets
 
 Built-in renderers (`ViewFactory`) for standard Android, AppCompat, AndroidX, and Material views:
-
-<img width="1080" height="1158" alt="clipboard_img_thumb" src="https://github.com/user-attachments/assets/35cdb6db-f212-47f3-9f98-a73938d8ecd6" />
 
 
 * **Basic Views & Text:** `View`, `TextView`, `Button`, `EditText`, `Space`, `CheckedTextView`, `TextClock`, `MaterialDivider`.
